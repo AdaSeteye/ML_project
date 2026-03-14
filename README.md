@@ -1,6 +1,6 @@
 # AI Decision Systems: Forecasting & Optimization
 
-A sample project demonstrating **AI-driven decision systems** with focus on **forecasting** and **optimization**, showcasing machine learning algorithms, data analysis, and model deployment.
+**AI-driven decision systems** with focus on **forecasting** and **optimization**, showcasing machine learning algorithms, data analysis, and model deployment.
 
 ## Overview
 
@@ -20,7 +20,7 @@ ai_decision_systems/
 ├── config/
 │   └── settings.yaml
 ├── data/
-│   └── sample_data.csv          # Generated sample dataset
+│   └── demand_data.csv         # Generated dataset
 ├── src/
 │   ├── __init__.py
 │   ├── analysis/                # Data analysis & EDA
@@ -59,7 +59,7 @@ pip install -r requirements.txt
 
 ## Quick Start
 
-### 1. Generate sample data
+### 1. Generate data
 
 ```bash
 python scripts/generate_data.py
@@ -108,4 +108,4 @@ streamlit run app.py
 
 ## License
 
-MIT
+MIT.

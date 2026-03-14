@@ -21,7 +21,7 @@ def _load_data():
     global _forecast_data
     if _forecast_data is not None:
         return _forecast_data
-    path = os.path.join(ROOT, "data", "sample_data.csv")
+    path = os.path.join(ROOT, "data", "demand_data.csv")
     if not os.path.isfile(path):
         return None
     _forecast_data = pd.read_csv(path)

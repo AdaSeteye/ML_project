@@ -16,7 +16,7 @@ sidebar = st.sidebar
 sidebar.header("Navigation")
 page = sidebar.radio("Go to", ["Forecasting", "Optimization", "Data Analysis"])
 
-data_path = os.path.join(ROOT, "data", "sample_data.csv")
+data_path = os.path.join(ROOT, "data", "demand_data.csv")
 df = None
 if os.path.isfile(data_path):
     df = pd.read_csv(data_path)

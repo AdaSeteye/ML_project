@@ -1,5 +1,5 @@
 """
-Generate sample time series data for forecasting and optimization demos.
+Generate time series data for forecasting and optimization.
 Creates synthetic demand/sales data with trend, seasonality, and noise.
 """
 import os
@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 from datetime import datetime, timedelta
 
-def generate_sample_data(
+def generate_data(
     n_days: int = 730,
     start_date: str = "2022-01-01",
     seed: int = 42,
@@ -45,9 +45,9 @@ def main():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     data_dir = os.path.join(base_dir, "data")
     os.makedirs(data_dir, exist_ok=True)
-    out_path = os.path.join(data_dir, "sample_data.csv")
+    out_path = os.path.join(data_dir, "demand_data.csv")
 
-    df = generate_sample_data(n_days=730)
+    df = generate_data(n_days=730)
     df.to_csv(out_path, index=False)
     print(f"Generated {len(df)} rows. Saved to {out_path}")
 

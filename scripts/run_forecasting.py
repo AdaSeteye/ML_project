@@ -13,7 +13,7 @@ from src.forecasting.train import train_forecasting_pipeline
 from src.forecasting.evaluate import evaluate_predictions
 
 def main():
-    data_path = os.path.join(ROOT, "data", "sample_data.csv")
+    data_path = os.path.join(ROOT, "data", "demand_data.csv")
     if not os.path.isfile(data_path):
         print("Data not found. Run: python scripts/generate_data.py")
         return

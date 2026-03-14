@@ -18,6 +18,6 @@ optimization:
     lead_time_days: 7
 
 data:
-  sample_data_path: "data/sample_data.csv"
+  data_path: "data/demand_data.csv"
   date_column: "date"
   target_column: "demand"
