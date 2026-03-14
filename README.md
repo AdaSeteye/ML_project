@@ -108,4 +108,4 @@ streamlit run app.py
 
 ## License
 
-MIT (sample project for demonstration).
+MIT
