@@ -1,0 +1,23 @@
+# AI Decision Systems - Configuration
+
+forecasting:
+  horizon_days: 30
+  train_test_split: 0.8
+  models:
+    - prophet
+    - arima
+    - xgboost
+    - ensemble
+
+optimization:
+  resource_allocation:
+    default_solver: "scipy"
+  inventory_optimization:
+    holding_cost_per_unit: 0.5
+    ordering_cost: 100
+    lead_time_days: 7
+
+data:
+  sample_data_path: "data/sample_data.csv"
+  date_column: "date"
+  target_column: "demand"
